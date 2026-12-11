@@ -1,2 +1,2 @@
 # gitclone
-hello Ever
+hello Everone
